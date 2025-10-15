@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "964497345009",
+    "project_id": "pokeapi-4ece1",
+    "storage_bucket": "pokeapi-4ece1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:964497345009:android:3d750a294912eee9d11c50",
+        "android_client_info": {
+          "package_name": "com.example.pokeapi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChESnVdIAfEMg8u5gnrN1oAJZ080GeDQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,6 @@
+<!-- res/drawable/type_chip.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FFCC00"/> <!-- puedes cambiar color según tipo -->
+    <corners android:radius="12dp"/>
+</shape>

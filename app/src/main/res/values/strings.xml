@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PokeAPI</string>
+    <string name="pokemon_image">Imagen del Pokémon</string>
+
+</resources>
